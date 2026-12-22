@@ -38,7 +38,7 @@ footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);color:v
 <body><div class="wrap">
 <nav><a href="./" class="on">English</a><a href="./ko.html" class="">한국어</a></nav>
 <h1>ChartWise — Privacy Policy</h1>
-<p><strong>Last updated:</strong> October 5, 2026
+<p><strong>Last updated:</strong> December 23, 2026
 <strong>App:</strong> ChartWise (Android &amp; iOS)
 <strong>Developer / Data controller:</strong> ChartWise
 <strong>Contact:</strong> seolasoft@gmail.com</p>
@@ -48,20 +48,17 @@ have. <strong>ChartWise is for education and entertainment only and is not inves
 <hr />
 <h2>1. Summary</h2>
 <ul>
-<li><strong>Your game data stays on your device.</strong> Progress, streaks, scores, statistics, and
-  settings are stored locally on your phone and are <strong>not transmitted to our servers</strong>.
-  We do not operate a user account system and do not collect your game data.
-  <strong>One optional exception:</strong> if you turn on <strong>Global daily ranking</strong> (off by default), your
-  daily‑challenge score is sent anonymously to show your percentile (Section 3.4).</li>
+<li><strong>Game data is stored on your device.</strong> We do not create user accounts. Some of it is sent to Google's servers only if you turn on either of two optional features: usage records if you agree to share usage statistics (Section 3.2), and your daily score if you turn on the global daily ranking (Section 3.4).</li>
 <li>The app shows <strong>ads</strong> (Google AdMob) and uses <strong>analytics</strong> (Google Firebase Analytics).
   These third‑party SDKs may collect limited device and usage data as described below.</li>
-<li><strong>Analytics runs only after you consent</strong>, and can be turned off at any time in
-  <strong>Settings → Analytics</strong>.</li>
+<li><strong>Analytics runs only after you consent.</strong> Where a consent form is required, we ask through
+  that form; elsewhere, the app asks you directly on first launch. You can turn it off at any
+  time in <strong>Settings → Share analytics</strong>.</li>
 <li>ChartWise is <strong>not directed to children</strong> (see Section 8).</li>
 </ul>
 <hr />
-<h2>2. Data stored on your device (not collected by us)</h2>
-<p>The following are saved only in the app's local storage on your device and never sent to us:</p>
+<h2>2. Data stored on your device</h2>
+<p>The following are saved in the app's storage on your device. If you agree to share usage statistics, the usage records listed in Section 3.2 are sent to Google's servers; if you turn on the global ranking, the scores described in Section 3.4 are sent.</p>
 <ul>
 <li>Quiz progress per question (times seen, times correct, last seen).</li>
 <li>Session statistics, scores, longest combo, and accuracy.</li>
@@ -69,8 +66,7 @@ have. <strong>ChartWise is for education and entertainment only and is not inves
 <li>App settings (reminder on/off and time, language, analytics opt‑in/out, onboarding state)
   and consent status.</li>
 </ul>
-<p>Uninstalling the app deletes this local data. Because it never leaves your device, we
-cannot access, export, or delete it for you.</p>
+<p>Uninstalling the app deletes the data on your device. If Google backup is on, this data may be backed up to your own Google account. We cannot see that backup.</p>
 <hr />
 <h2>3. Data collected by third‑party SDKs</h2>
 <p>We integrate the following third parties. Each acts under its own privacy policy.</p>
@@ -81,20 +77,26 @@ cannot access, export, or delete it for you.</p>
 <li><strong>Data typically processed by the ad SDK:</strong> device identifiers (including advertising
   ID where permitted), coarse/approximate location inferred from IP, device and network
   information, and ad interaction events.</li>
-<li><strong>Personalized vs. non‑personalized ads:</strong> governed by your consent choice (Section 5).
-  Without consent, the app requests <strong>non‑personalized ads (NPA)</strong> only.</li>
+<li><strong>Personalized vs. non‑personalized ads:</strong> Where a consent form is required, we request
+  personalized ads only if you consent. Elsewhere, personalized ads may be shown; you can limit
+  them by deleting or resetting your advertising ID in your device settings.</li>
 <li>Google AdMob privacy: https://support.google.com/admob/answer/6128543 and
   https://policies.google.com/privacy</li>
 </ul>
 <h3>3.2 Google Firebase Analytics (usage analytics)</h3>
 <ul>
-<li><strong>Purpose:</strong> to understand aggregate, anonymous product usage (e.g., rounds played,
+<li><strong>Purpose:</strong> to understand product usage without directly identifying you (e.g., rounds played,
   sessions, daily‑challenge participation) so we can improve the app.</li>
-<li><strong>Data typically processed:</strong> app instance identifiers, device/OS information, and
-  in‑app event parameters (for example: pillar, difficulty, correct/incorrect, hint used,
-  session length, ad placement shown). We do not use this to identify you personally.</li>
-<li><strong>Consent‑gated:</strong> analytics events are collected <strong>only when analytics is enabled</strong>.
-  When disabled, collection is turned off.</li>
+<li><strong>Data processed:</strong> After you consent, we process the following. We do not use this to identify you personally.<ul>
+<li>App installation identifier, device and OS information, app version, and approximate region inferred from IP address</li>
+<li>Usage records: onboarding completion, question type, difficulty, whether the answer was correct, whether a review of a previously missed question succeeded, hint and retry use, the number of questions played and answered correctly in each session, play time, daily score and streak, sharing, ranking participation and review prompts, where ads were shown and the type of rewarded ad, and ad and tracking consent results</li>
+<li>Information Firebase records automatically: first launch, session start and engagement time, screen transitions, app and OS updates, app removal, ad impressions and clicks, and similar events (<a href="https://support.google.com/analytics/answer/9234069">Google's full list</a>)</li>
+</ul>
+</li>
+<li><strong>Consent‑gated:</strong> We do not collect analytics data before you consent. The app works the same
+  if you decline. If you withdraw consent, collection stops.</li>
+<li><strong>Retention:</strong> User-level and event-level analytics data is kept for 2 months. Aggregated
+  statistics that do not distinguish users may be kept longer.</li>
 <li>Firebase privacy: https://firebase.google.com/support/privacy</li>
 </ul>
 <h3>3.3 Google User Messaging Platform (UMP) &amp; Apple ATT</h3>
@@ -120,14 +122,16 @@ cannot access, export, or delete it for you.</p>
 <hr />
 <h2>4. Why we process this data (legal bases)</h2>
 <p>Where the GDPR or similar laws apply, our legal bases are:
-- <strong>Consent</strong> — for personalized advertising, analytics, and (iOS) use of the advertising
-  identifier for tracking. You may withdraw consent at any time (Section 5).
+- <strong>Consent</strong> — Analytics, personalized advertising where a consent form is required, and (iOS)
+  use of the advertising identifier for tracking. You may withdraw consent at any time (Section 5).
 - <strong>Legitimate interests / contractual necessity</strong> — for showing non‑personalized ads that
   keep the app free and for the app to function.</p>
+<p>In South Korea, we collect usage statistics only with your consent. Users under 14 cannot give
+this consent. Section 3.1 and Section 5 explain how ad data is handled and how to opt out.</p>
 <hr />
 <h2>5. Your choices and how to withdraw consent</h2>
 <ul>
-<li><strong>Analytics toggle:</strong> Settings → Analytics. Turning it off stops analytics collection.</li>
+<li><strong>Share analytics:</strong> Settings → Share analytics. Turning it off stops analytics collection.</li>
 <li><strong>Consent (GDPR regions):</strong> the UMP consent form is shown on first launch after
   onboarding; you can change your choice later via the in‑app privacy/consent option.</li>
 <li><strong>iOS tracking (ATT):</strong> manage under iOS Settings → Privacy &amp; Security → Tracking, or
@@ -138,7 +142,7 @@ cannot access, export, or delete it for you.</p>
 </ul>
 <hr />
 <h2>6. Data sharing</h2>
-<p>We do not share game data. Optional ranking scores (Section 3.4) are stored in Google Cloud
+<p>We do not sell game data. Usage statistics you agree to share are processed by Google as described in Section 3.2. Optional ranking scores (Section 3.4) are stored in Google Cloud
 Firestore on our behalf and are used only to compute daily percentiles. The third‑party SDKs above process
 data as independent controllers/processors under their own policies for the purposes
 described. We may disclose information if required by law.</p>
@@ -146,10 +150,9 @@ described. We may disclose information if required by law.</p>
 <h2>7. Data retention</h2>
 <ul>
 <li>On‑device data persists until you delete it or uninstall the app.</li>
-<li>Data processed by AdMob and Firebase is retained per Google's policies and your
-  Firebase/AdMob configuration.</li>
-<li>Optional ranking scores (Section 3.4) are kept only as long as needed for daily rankings;
-  you can request deletion at any time by email.</li>
+<li>Section 3.2 states how long analytics data is kept. Data processed by AdMob is retained per
+  Google's policies.</li>
+<li>Optional ranking scores (Section 3.4) are cleaned up monthly and deleted no later than 60 days after they are sent.</li>
 </ul>
 <hr />
 <h2>8. Children</h2>
